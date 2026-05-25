@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Professional Books Hub</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:#f4f7fb;
+        color:#333;
+    }
+
+    header{
+        background:#1e3a5f;
+        color:white;
+        padding:20px 10%;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+    }
+
+    header h1{
+        font-size:32px;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin-left:20px;
+        font-weight:bold;
+    }
+
+    .hero{
+        background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url('https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1400&q=80');
+        background-size:cover;
+        background-position:center;
+        color:white;
+        text-align:center;
+        padding:100px 10%;
+    }
+
+    .hero h2{
+        font-size:48px;
+        margin-bottom:20px;
+    }
+
+    .hero p{
+        font-size:18px;
+        margin-bottom:30px;
+    }
+
+    .hero button{
+        background:#ff9800;
+        color:white;
+        border:none;
+        padding:15px 30px;
+        font-size:16px;
+        border-radius:5px;
+        cursor:pointer;
+    }
+
+    .section{
+        padding:60px 10%;
+    }
+
+    .section-title{
+        text-align:center;
+        font-size:36px;
+        margin-bottom:40px;
+        color:#1e3a5f;
+    }
+
+    .books{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:30px;
+    }
+
+    .book-card{
+        background:white;
+        border-radius:10px;
+        overflow:hidden;
+        box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        transition:0.3s;
+    }
+
+    .book-card:hover{
+        transform:translateY(-8px);
+    }
+
+    .book-card img{
+        width:100%;
+        height:280px;
+        object-fit:cover;
+    }
+
+    .book-content{
+        padding:20px;
+    }
+
+    .book-content h3{
+        margin-bottom:10px;
+        color:#1e3a5f;
+    }
+
+    .book-content p{
+        font-size:14px;
+        line-height:1.6;
+        margin-bottom:15px;
+    }
+
+    .book-content button{
+        background:#1e3a5f;
+        color:white;
+        border:none;
+        padding:10px 20px;
+        border-radius:5px;
+        cursor:pointer;
+    }
+
+    .categories{
+        display:flex;
+        flex-wrap:wrap;
+        gap:20px;
+        justify-content:center;
+    }
+
+    .category{
+        background:white;
+        padding:20px 30px;
+        border-radius:8px;
+        box-shadow:0 3px 8px rgba(0,0,0,0.1);
+        font-weight:bold;
+    }
+
+    footer{
+        background:#1e3a5f;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:40px;
+    }
+
+    @media(max-width:768px){
+        .hero h2{
+            font-size:32px;
+        }
+
+        nav{
+            display:none;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ProBooks</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Books</a>
+        <a href="#">Categories</a>
+        <a href="#">Best Sellers</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Books for Modern Professionals</h2>
+    <p>
+        Explore business, leadership, technology, finance, marketing,
+        productivity, and career development books for professionals.
+    </p>
+
+    <button>Browse Collection</button>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Featured Professional Books</h2>
+
+    <div class="books">
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80">
+
+            <div class="book-content">
+                <h3>Business Strategy</h3>
+
+                <p>
+                    Learn modern business strategies and management techniques
+                    used by successful companies worldwide.
+                </p>
+
+                <button>View Details</button>
+            </div>
+        </div>
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80">
+
+            <div class="book-content">
+                <h3>Leadership Skills</h3>
+
+                <p>
+                    Improve leadership, communication, and decision-making skills
+                    for professional growth.
+                </p>
+
+                <button>View Details</button>
+            </div>
+        </div>
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80">
+
+            <div class="book-content">
+                <h3>Technology & AI</h3>
+
+                <p>
+                    Discover books covering programming, AI, cybersecurity,
+                    cloud computing, and digital innovation.
+                </p>
+
+                <button>View Details</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Popular Categories</h2>
+
+    <div class="categories">
+        <div class="category">Business</div>
+        <div class="category">Finance</div>
+        <div class="category">Marketing</div>
+        <div class="category">Technology</div>
+        <div class="category">Leadership</div>
+        <div class="category">Productivity</div>
+    </div>
+</section>
+
+<footer>
+    <p>
+        © 2026 ProBooks | Professional Learning & Knowledge Hub
+    </p>
+</footer>
+
+</body>
+</html>
